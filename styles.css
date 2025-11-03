@@ -1,0 +1,21 @@
+* {
+    background-color: rgb(228, 199, 157);
+    box-sizing: border-box;
+    margin: 10px auto;
+}
+
+h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+.title-img {
+    height: auto;
+    width: 700px;
+}
+
+.sub-img {
+    height: auto;
+    width: 150px;
+    vertical-align: middle;
+}
